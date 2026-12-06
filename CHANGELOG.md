@@ -2,6 +2,16 @@
 
 遵循语义化版本：修 bug → patch，新增能力 → minor，改变契约 → major。
 
+## v1.0.9 — 2026-12-06
+
+影响面：memo-cardlink(SKILL.md, README.md, agents/openai.yaml, references/series-sync.md, references/satellites.md, scripts/check_updates.py, scripts/test_check_updates.py, version.json)
+
+### 变更
+
+- 统一 S0 系列同步入口到 `references/series-sync.md`。
+- 新增只读更新检查 `scripts/check_updates.py` 与测试，候选不自动安装。
+- 接入 `memo-maintenance` 收尾路由；只读排查与普通业务不触发发布。
+
 ## v1.0.7 — 2026-11-14
 
 影响面：memo-cardlink(SKILL.md, CHANGELOG.md, references/card-link-formats.md)

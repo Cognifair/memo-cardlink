@@ -2,10 +2,16 @@
 name: memo-cardlink
 description: 卡跳跳 Memo-CardLink（原 Memo-Link），通过官方 MaiMemo OpenAPI 为现有墨墨记忆卡创建、修复和核验单向跳转或双向链接。用于目录卡导航、相关卡互链和 Card 引用审计；不负责仅打开卡片、移动卡片或新建卡片正文。
 metadata:
-  version: "1.0.7"
+  version: "1.0.9"
 ---
 
-# 卡跳跳 Memo-CardLink v1.0.7
+# 卡跳跳 Memo-CardLink v1.0.9
+
+**系列同步（S0）**：正式业务开场按 [系列同步](references/series-sync.md)；纯本地备料、校验、离线测试及已完成 S0 的同一任务不触发。
+
+<!-- memo-maintenance:begin -->
+**维护收尾**：实际修改本技能文件并验证后，结束前调用 `maimemo-publisher` 执行本地 Beta 升版与同步；冲突就报告阻塞。只读排查、普通业务不触发，同批重试不重复升号，也不授权推送。
+<!-- memo-maintenance:end -->
 
 调用名：`$memo-cardlink`。原名 Memo-Link；用户沿用旧名称时按本技能处理，无需另建双向链接技能。旧 `$memo-link` 不再是独立安装入口。
 
