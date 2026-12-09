@@ -1,5 +1,5 @@
 interface:
-  display_name: "卡跳跳 Memo-CardLink v1.0.9"
+  display_name: "卡跳跳 Memo-CardLink v1.0.10"
   short_description: "通过官方 API 创建、修复并核验墨墨记忆卡单向跳转与双向链接"
   default_prompt: "请使用 $memo-cardlink 为指定的现有墨墨记忆卡建立单向跳转或双向链接，并核验修改结果。"
 
