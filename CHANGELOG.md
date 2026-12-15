@@ -2,6 +2,15 @@
 
 遵循语义化版本：修 bug → patch，新增能力 → minor，改变契约 → major。
 
+## v1.0.11 — 2026-12-15
+
+影响面：memo-cardlink(SKILL.md, README.md, agents/openai.yaml, scripts/cli.py, scripts/test_cli.py, version.json)
+
+### 修复
+
+- 允许 Card#ID 的 root_id 包含 `.`；修复带点号的 Markji 卡片 ID 被 CLI 拒绝的问题。
+- 新增回归测试，保持单向/双向链接与审计契约不变。
+
 ## v1.0.10 — 2026-12-09
 
 影响面：memo-cardlink(SKILL.md, README.md, agents/openai.yaml, references/series-sync.md, references/satellites.md, scripts/check_updates.py, scripts/test_check_updates.py, version.json)

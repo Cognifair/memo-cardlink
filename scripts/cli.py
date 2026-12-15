@@ -5,15 +5,16 @@ import json
 import re
 import sys
 
-ROOT = re.compile(r"^[A-Za-z0-9_-]+$")
-REFERENCE = re.compile(r"^\[Card#ID/([A-Za-z0-9_-]+)#([^\]\n]+)\]$")
+# Markji root ids are base64url-like and may contain "." (e.g. mkjr_JUJaL.JVNlJeisW7LP.xPQ)
+ROOT = re.compile(r"^[A-Za-z0-9_.-]+$")
+REFERENCE = re.compile(r"^\[Card#ID/([A-Za-z0-9_.-]+)#([^\]\n]+)\]$")
 
 
 def build(root_id, label):
     root_id = (root_id or "").strip()
     label = (label or "").strip()
     if not ROOT.fullmatch(root_id):
-        raise ValueError("root_id must be non-empty letters/digits/_-, without spaces")
+        raise ValueError("root_id must be non-empty letters/digits/_/./-, without spaces")
     if not label or "]" in label or "\n" in label or "\r" in label:
         raise ValueError("label must be non-empty and must not contain ] or newlines")
     return f"[Card#ID/{root_id}#{label}]"

@@ -26,6 +26,12 @@ class CardLinkCliTests(unittest.TestCase):
         self.assertEqual(parsed["root_id"], "abc123")
         self.assertEqual(parsed["label"], "第一章")
 
+    def test_accepts_dotted_root_id(self):
+        root_id = "mkjr_JUJaL.JVNlJeisW7LP.xPQ"
+        value = MODULE.build(root_id, "arctan与arccot绝对值")
+        self.assertEqual(value, f"[Card#ID/{root_id}#arctan与arccot绝对值]")
+        self.assertEqual(MODULE.check(value)["root_id"], root_id)
+
     def test_rejects_web_url(self):
         with self.assertRaises(ValueError):
             MODULE.check("https://www.markji.com/deck/editor/x?cardId=y")
