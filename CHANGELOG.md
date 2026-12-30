@@ -2,6 +2,15 @@
 
 遵循语义化版本：修 bug → patch，新增能力 → minor，改变契约 → major。
 
+## v1.0.15 — 2026-12-31
+
+影响面：memo-cardlink(SKILL.md, README.md, agents/openai.yaml, references/satellites.md, version.json)
+
+### 变更
+
+- OCR 支链更名 memo-mineruocr → memo-ocr，系列引用同步。
+- 不改变互链与审计业务契约。
+
 ## v1.0.14 — 2026-12-23
 
 影响面：memo-cardlink(SKILL.md, README.md, agents/openai.yaml, references/series-sync.md, references/satellites.md, scripts/check_updates.py, scripts/test_check_updates.py, version.json)
